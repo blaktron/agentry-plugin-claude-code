@@ -1,12 +1,12 @@
 {
   "name": "agentry",
-  "version": "0.7.4",
+  "version": "0.7.5",
   "description": "Find, verify, install and run QuickAgents (signed, scanned agent packages with a declared capability contract) and build your own, from your agent host.",
   "author": {
     "name": "Agentry",
     "url": "https://secureagentry.net"
   },
-  "homepage": "https://docs.secureagentry.net/agentry/mcp/",
+  "homepage": "https://docs.secureagentry.net/agentry/plugins/",
   "repository": "https://github.com/blaktron/agentry-plugin-claude-code",
   "license": "MIT",
   "keywords": [
@@ -21,7 +21,7 @@
   ],
   "displayName": "Agentry",
   "icon": "./assets/icon.png",
-  "documentationUrl": "https://docs.secureagentry.net/agentry/mcp/",
+  "documentationUrl": "https://docs.secureagentry.net/agentry/plugins/",
   "supportUrl": "https://secureagentry.net/contact",
   "privacyPolicyUrl": "https://secureagentry.net/privacy",
   "termsOfServiceUrl": "https://secureagentry.net/terms"

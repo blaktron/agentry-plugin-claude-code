@@ -27,4 +27,4 @@ Then run `/agentry:setup`.
 - The Agentry MCP server 0.7.39, bundled in `server/`, which drives the CLI.
 
 Signing in stays in your terminal (`agentry login`); the plugin never sees
-your token. Documentation: https://docs.secureagentry.net/agentry/mcp/. Privacy: https://secureagentry.net/privacy.
+your token. Documentation: https://docs.secureagentry.net/agentry/plugins/. Privacy: https://secureagentry.net/privacy.
